@@ -1,0 +1,116 @@
+{
+  "agent_name": "Spending Summary Agent",
+  "agent_id": "69a061366beee35ed2d09594",
+  "description": "Aggregates approved expenses by category, department, employee, and time period to generate structured spending reports and payroll-ready summaries with trend analysis",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "report_id": "string",
+      "report_title": "string",
+      "date_range": {
+        "start": "string",
+        "end": "string"
+      },
+      "total_expenses": "number",
+      "total_approved": "number",
+      "total_pending": "number",
+      "total_rejected": "number",
+      "category_breakdown": [
+        {
+          "category": "string",
+          "amount": "number",
+          "count": "number",
+          "percentage": "number"
+        }
+      ],
+      "department_breakdown": [
+        {
+          "department": "string",
+          "amount": "number",
+          "count": "number"
+        }
+      ],
+      "top_spenders": [
+        {
+          "employee": "string",
+          "amount": "number",
+          "count": "number"
+        }
+      ],
+      "trend_analysis": {
+        "vs_previous_period": "string",
+        "trend_direction": "string",
+        "key_insight": "string"
+      },
+      "payroll_summary": {
+        "total_reimbursement": "number",
+        "employee_count": "number",
+        "average_per_employee": "number"
+      },
+      "recommendations": [
+        "string"
+      ],
+      "generated_at": "string"
+    }
+  },
+  "example_response": {
+    "result": {
+      "report_id": "Unique report identifier",
+      "report_title": "Title of the report",
+      "date_range": {
+        "start": "sample string",
+        "end": "sample string"
+      },
+      "total_expenses": 0,
+      "total_approved": 0,
+      "total_pending": 0,
+      "total_rejected": 0,
+      "category_breakdown": [
+        {
+          "category": "sample string",
+          "amount": 0,
+          "count": 0,
+          "percentage": 0
+        }
+      ],
+      "department_breakdown": [
+        {
+          "department": "sample string",
+          "amount": 0,
+          "count": 0
+        }
+      ],
+      "top_spenders": [
+        {
+          "employee": "sample string",
+          "amount": 0,
+          "count": 0
+        }
+      ],
+      "trend_analysis": {
+        "vs_previous_period": "sample string",
+        "trend_direction": "sample string",
+        "key_insight": "sample string"
+      },
+      "payroll_summary": {
+        "total_reimbursement": 0,
+        "employee_count": 0,
+        "average_per_employee": 0
+      },
+      "recommendations": [
+        "sample string"
+      ],
+      "generated_at": "Timestamp of report generation"
+    }
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}

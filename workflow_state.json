@@ -1,0 +1,16 @@
+{
+  "agents": {
+    "expense_processing_agent": {
+      "agent_id": "69a06135c0991565d3320a90",
+      "name": "Expense Processing Agent"
+    },
+    "approval_workflow_agent": {
+      "agent_id": "69a06135411026812e0bb467",
+      "name": "Approval Workflow Agent"
+    },
+    "spending_summary_agent": {
+      "agent_id": "69a061366beee35ed2d09594",
+      "name": "Spending Summary Agent"
+    }
+  }
+}

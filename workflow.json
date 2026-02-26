@@ -1,0 +1,42 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Employee / Manager / Finance",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "expense_processing_agent",
+      "type": "Agent",
+      "label": "Expense Processing Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "approval_workflow_agent",
+      "type": "Agent",
+      "label": "Approval Workflow Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "spending_summary_agent",
+      "type": "Agent",
+      "label": "Spending Summary Agent",
+      "nodeCategory": "agent"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "expense_processing_agent"
+    },
+    {
+      "source": "expense_processing_agent",
+      "target": "approval_workflow_agent"
+    },
+    {
+      "source": "approval_workflow_agent",
+      "target": "spending_summary_agent"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "agent_name": "Approval Workflow Agent",
+  "agent_id": "69a06135411026812e0bb467",
+  "description": "Analyzes pending expenses against company policy, provides approval/rejection recommendation with reasoning, processes manager decisions, and generates reminder notifications for stale approvals",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "expense_id": "string",
+      "recommendation": "string",
+      "confidence": "number",
+      "reasoning": "string",
+      "policy_analysis": {
+        "budget_check": "string",
+        "receipt_check": "string",
+        "category_check": "string",
+        "description_check": "string"
+      },
+      "risk_level": "string",
+      "risk_factors": [
+        "string"
+      ],
+      "suggested_action": "string",
+      "reminder_flag": "boolean",
+      "reminder_message": "string",
+      "processed_decision": "string",
+      "decision_notes": "string"
+    }
+  },
+  "example_response": {
+    "result": {
+      "expense_id": "The expense being reviewed",
+      "recommendation": "approve, review, or reject",
+      "confidence": 0,
+      "reasoning": "Detailed reasoning for the recommendation",
+      "policy_analysis": {
+        "budget_check": "sample string",
+        "receipt_check": "sample string",
+        "category_check": "sample string",
+        "description_check": "sample string"
+      },
+      "risk_level": "low, medium, or high",
+      "risk_factors": [
+        "sample string"
+      ],
+      "suggested_action": "What the manager should do",
+      "reminder_flag": false,
+      "reminder_message": "Message about stale status if applicable",
+      "processed_decision": "The final decision if manager has acted",
+      "decision_notes": "Any notes from the manager"
+    }
+  }
+}

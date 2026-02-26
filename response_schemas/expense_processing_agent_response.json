@@ -1,0 +1,54 @@
+{
+  "agent_name": "Expense Processing Agent",
+  "agent_id": "69a06135c0991565d3320a90",
+  "description": "Receives submitted expense details (amount, category, receipt, notes), auto-categorizes the expense type, flags policy violations (e.g., over budget limit, missing receipt, duplicate entry), and structures the expense record for the approval queue",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "expense_id": "string",
+      "original_category": "string",
+      "suggested_category": "string",
+      "amount": "number",
+      "status": "string",
+      "flags": [
+        {
+          "type": "string",
+          "severity": "string",
+          "explanation": "string"
+        }
+      ],
+      "policy_compliance": {
+        "is_compliant": "boolean",
+        "violations_count": "number"
+      },
+      "summary": "string",
+      "processed_date": "string",
+      "approval_ready": "boolean"
+    }
+  },
+  "example_response": {
+    "result": {
+      "expense_id": "Unique identifier for the expense",
+      "original_category": "Category selected by employee",
+      "suggested_category": "AI-suggested category",
+      "amount": 0,
+      "status": "Either clean or flagged",
+      "flags": [
+        {
+          "type": "sample string",
+          "severity": "low, medium, or high",
+          "explanation": "sample string"
+        }
+      ],
+      "policy_compliance": {
+        "is_compliant": false,
+        "violations_count": 0
+      },
+      "summary": "Brief summary of the processing result",
+      "processed_date": "Date when processed",
+      "approval_ready": false
+    }
+  }
+}
